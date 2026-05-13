@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WAV音效檔播放器", "WAV音效檔播放器\WAV音效檔播放器.csproj", "{20A05B93-6A33-4891-A39C-7A38331153F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{20A05B93-6A33-4891-A39C-7A38331153F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20A05B93-6A33-4891-A39C-7A38331153F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20A05B93-6A33-4891-A39C-7A38331153F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20A05B93-6A33-4891-A39C-7A38331153F5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {143693B3-EB43-4078-BCF1-2454E30A0917}
+	EndGlobalSection
+EndGlobal
